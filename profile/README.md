@@ -36,6 +36,7 @@ Both are free and in beta, for Windows 10 and 11. New here? Read [Getting starte
 <table>
   <tr><th colspan="2" align="left">Game files and mods</th></tr>
   <tr><td><a href="https://github.com/tonewright/urtext">Urtext</a></td><td>Reads the paks, IoStore containers and assets of Unreal Engine games, without the engine</td></tr>
+  <tr><td><a href="https://github.com/tonewright/tessitura">Tessitura</a></td><td>Decodes, shrinks and encodes game textures</td></tr>
   <tr><td><a href="https://github.com/tonewright/stave">Stave</a></td><td>Reads, edits and checks the files of an Overtone mod</td></tr>
   <tr><td><a href="https://github.com/tonewright/lexicon">Lexicon</a></td><td>Reads keyboard shortcuts and checks texture names in mod files</td></tr>
   <tr><th colspan="2" align="left">Meshes and motion</th></tr>

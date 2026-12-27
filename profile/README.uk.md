@@ -36,6 +36,7 @@
 <table>
   <tr><th colspan="2" align="left">Файли гри й моди</th></tr>
   <tr><td><a href="https://github.com/tonewright/urtext">Urtext</a></td><td>Читає pak-файли, контейнери IoStore та асети ігор на Unreal Engine без самого рушія</td></tr>
+  <tr><td><a href="https://github.com/tonewright/tessitura">Tessitura</a></td><td>Декодує, зменшує та кодує ігрові текстури</td></tr>
   <tr><td><a href="https://github.com/tonewright/stave">Stave</a></td><td>Читає, редагує й перевіряє файли мода Overtone</td></tr>
   <tr><td><a href="https://github.com/tonewright/lexicon">Lexicon</a></td><td>Читає комбінації клавіш і перевіряє назви текстур у файлах модів</td></tr>
   <tr><th colspan="2" align="left">Меші й рух</th></tr>

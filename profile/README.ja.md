@@ -36,6 +36,7 @@
 <table>
   <tr><th colspan="2" align="left">ゲームファイルとMOD</th></tr>
   <tr><td><a href="https://github.com/tonewright/urtext">Urtext</a></td><td>Unreal Engine 製ゲームの pak、IoStore コンテナ、アセットをエンジンなしで読み込む</td></tr>
+  <tr><td><a href="https://github.com/tonewright/tessitura">Tessitura</a></td><td>ゲームのテクスチャをデコード、縮小、エンコードする</td></tr>
   <tr><td><a href="https://github.com/tonewright/stave">Stave</a></td><td>Overtone のMODファイルを読み込み、編集、検証する</td></tr>
   <tr><td><a href="https://github.com/tonewright/lexicon">Lexicon</a></td><td>MODファイルのショートカットキーを読み込み、テクスチャ名を検証する</td></tr>
   <tr><th colspan="2" align="left">メッシュと動き</th></tr>
