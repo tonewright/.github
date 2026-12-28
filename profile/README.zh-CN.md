@@ -7,8 +7,8 @@
 <p align="center"><a href="https://github.com/tonewright/.github/blob/main/profile/README.md">English</a> · <b>简体中文</b> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.ko.md">한국어</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.ja.md">日本語</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.de.md">Deutsch</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.uk.md">Українська</a></p>
 
 <p align="center">
-  <a href="https://tonewright.dev/"><img src="https://img.shields.io/github/v/release/tonewright/overtone-releases?filter=Timbre*&display_name=release&label=%E4%B8%8B%E8%BD%BD&labelColor=161920&color=d9c08a&style=for-the-badge" alt="下载"></a>
-  <a href="https://tonewright.dev/guides.html"><img src="https://img.shields.io/badge/%E6%8C%87%E5%8D%97-161920?style=for-the-badge" alt="指南"></a>
+  <a href="https://overtone.tools/"><img src="https://img.shields.io/github/v/release/tonewright/overtone-releases?filter=Timbre*&display_name=release&label=%E4%B8%8B%E8%BD%BD&labelColor=161920&color=d9c08a&style=for-the-badge" alt="下载"></a>
+  <a href="https://overtone.tools/guides.html"><img src="https://img.shields.io/badge/%E6%8C%87%E5%8D%97-161920?style=for-the-badge" alt="指南"></a>
   <a href="https://discord.gg/QrD7CSGAbC"><img src="https://img.shields.io/badge/Discord-161920?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://github.com/orgs/tonewright/projects/1"><img src="https://img.shields.io/badge/%E8%B7%AF%E7%BA%BF%E5%9B%BE-161920?style=for-the-badge" alt="路线图"></a>
 </p>
@@ -22,7 +22,7 @@
   </tr>
 </table>
 
-两者均免费，目前为测试版，支持 Windows 10 和 11。新用户请看[入门指南](https://tonewright.dev/getting-started.html)；已有 Mod 的用户请看[从 WWMI 迁移](https://tonewright.dev/from-wwmi.html)。指南为英文。
+两者均免费，目前为测试版，支持 Windows 10 和 11。新用户请看[入门指南](https://overtone.tools/getting-started.html)；已有 Mod 的用户请看[从 WWMI 迁移](https://overtone.tools/from-wwmi.html)。指南为英文。
 
 ## 动态与帮助
 

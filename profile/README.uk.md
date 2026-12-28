@@ -7,8 +7,8 @@
 <p align="center"><a href="https://github.com/tonewright/.github/blob/main/profile/README.md">English</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.zh-CN.md">简体中文</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.ko.md">한국어</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.ja.md">日本語</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.de.md">Deutsch</a> · <b>Українська</b></p>
 
 <p align="center">
-  <a href="https://tonewright.dev/"><img src="https://img.shields.io/github/v/release/tonewright/overtone-releases?filter=Timbre*&display_name=release&label=%D0%97%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B8%D1%82%D0%B8&labelColor=161920&color=d9c08a&style=for-the-badge" alt="Завантажити"></a>
-  <a href="https://tonewright.dev/guides.html"><img src="https://img.shields.io/badge/%D0%9F%D0%BE%D1%81%D1%96%D0%B1%D0%BD%D0%B8%D0%BA%D0%B8-161920?style=for-the-badge" alt="Посібники"></a>
+  <a href="https://overtone.tools/"><img src="https://img.shields.io/github/v/release/tonewright/overtone-releases?filter=Timbre*&display_name=release&label=%D0%97%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B8%D1%82%D0%B8&labelColor=161920&color=d9c08a&style=for-the-badge" alt="Завантажити"></a>
+  <a href="https://overtone.tools/guides.html"><img src="https://img.shields.io/badge/%D0%9F%D0%BE%D1%81%D1%96%D0%B1%D0%BD%D0%B8%D0%BA%D0%B8-161920?style=for-the-badge" alt="Посібники"></a>
   <a href="https://discord.gg/QrD7CSGAbC"><img src="https://img.shields.io/badge/Discord-161920?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://github.com/orgs/tonewright/projects/1"><img src="https://img.shields.io/badge/%D0%9F%D0%BB%D0%B0%D0%BD%D0%B8-161920?style=for-the-badge" alt="Плани"></a>
 </p>
@@ -22,7 +22,7 @@
   </tr>
 </table>
 
-Обидві програми безкоштовні, перебувають у бета-версії та працюють на Windows 10 і 11. Якщо ви тут уперше, прочитайте [Перші кроки](https://tonewright.dev/getting-started.html). Якщо вже маєте моди, прочитайте [Перехід із WWMI](https://tonewright.dev/from-wwmi.html). Посібники англійською.
+Обидві програми безкоштовні, перебувають у бета-версії та працюють на Windows 10 і 11. Якщо ви тут уперше, прочитайте [Перші кроки](https://overtone.tools/getting-started.html). Якщо вже маєте моди, прочитайте [Перехід із WWMI](https://overtone.tools/from-wwmi.html). Посібники англійською.
 
 ## Новини й допомога
 

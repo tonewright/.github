@@ -7,8 +7,8 @@
 <p align="center"><a href="https://github.com/tonewright/.github/blob/main/profile/README.md">English</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.zh-CN.md">简体中文</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.ko.md">한국어</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.ja.md">日本語</a> · <b>Deutsch</b> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.uk.md">Українська</a></p>
 
 <p align="center">
-  <a href="https://tonewright.dev/"><img src="https://img.shields.io/github/v/release/tonewright/overtone-releases?filter=Timbre*&display_name=release&label=Download&labelColor=161920&color=d9c08a&style=for-the-badge" alt="Download"></a>
-  <a href="https://tonewright.dev/guides.html"><img src="https://img.shields.io/badge/Anleitungen-161920?style=for-the-badge" alt="Anleitungen"></a>
+  <a href="https://overtone.tools/"><img src="https://img.shields.io/github/v/release/tonewright/overtone-releases?filter=Timbre*&display_name=release&label=Download&labelColor=161920&color=d9c08a&style=for-the-badge" alt="Download"></a>
+  <a href="https://overtone.tools/guides.html"><img src="https://img.shields.io/badge/Anleitungen-161920?style=for-the-badge" alt="Anleitungen"></a>
   <a href="https://discord.gg/QrD7CSGAbC"><img src="https://img.shields.io/badge/Discord-161920?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://github.com/orgs/tonewright/projects/1"><img src="https://img.shields.io/badge/Roadmap-161920?style=for-the-badge" alt="Roadmap"></a>
 </p>
@@ -22,7 +22,7 @@
   </tr>
 </table>
 
-Beide sind kostenlos, in der Beta und laufen unter Windows 10 und 11. Neu hier? Lies [Erste Schritte](https://tonewright.dev/getting-started.html). Du hast schon Mods? Lies [Umstieg von WWMI](https://tonewright.dev/from-wwmi.html). Die Anleitungen sind auf Englisch.
+Beide sind kostenlos, in der Beta und laufen unter Windows 10 und 11. Neu hier? Lies [Erste Schritte](https://overtone.tools/getting-started.html). Du hast schon Mods? Lies [Umstieg von WWMI](https://overtone.tools/from-wwmi.html). Die Anleitungen sind auf Englisch.
 
 ## Neues und Hilfe
 

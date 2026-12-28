@@ -7,8 +7,8 @@
 <p align="center"><a href="https://github.com/tonewright/.github/blob/main/profile/README.md">English</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.zh-CN.md">简体中文</a> · <b>한국어</b> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.ja.md">日本語</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.de.md">Deutsch</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.uk.md">Українська</a></p>
 
 <p align="center">
-  <a href="https://tonewright.dev/"><img src="https://img.shields.io/github/v/release/tonewright/overtone-releases?filter=Timbre*&display_name=release&label=%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C&labelColor=161920&color=d9c08a&style=for-the-badge" alt="다운로드"></a>
-  <a href="https://tonewright.dev/guides.html"><img src="https://img.shields.io/badge/%EA%B0%80%EC%9D%B4%EB%93%9C-161920?style=for-the-badge" alt="가이드"></a>
+  <a href="https://overtone.tools/"><img src="https://img.shields.io/github/v/release/tonewright/overtone-releases?filter=Timbre*&display_name=release&label=%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C&labelColor=161920&color=d9c08a&style=for-the-badge" alt="다운로드"></a>
+  <a href="https://overtone.tools/guides.html"><img src="https://img.shields.io/badge/%EA%B0%80%EC%9D%B4%EB%93%9C-161920?style=for-the-badge" alt="가이드"></a>
   <a href="https://discord.gg/QrD7CSGAbC"><img src="https://img.shields.io/badge/Discord-161920?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://github.com/orgs/tonewright/projects/1"><img src="https://img.shields.io/badge/%EB%A1%9C%EB%93%9C%EB%A7%B5-161920?style=for-the-badge" alt="로드맵"></a>
 </p>
@@ -22,7 +22,7 @@
   </tr>
 </table>
 
-둘 다 무료이고 베타 버전이며, Windows 10과 11에서 쓸 수 있어요. 처음이라면 [시작하기](https://tonewright.dev/getting-started.html)를, 이미 모드가 있다면 [WWMI에서 옮겨 오기](https://tonewright.dev/from-wwmi.html)를 읽어 보세요. 가이드는 영어로 되어 있어요.
+둘 다 무료이고 베타 버전이며, Windows 10과 11에서 쓸 수 있어요. 처음이라면 [시작하기](https://overtone.tools/getting-started.html)를, 이미 모드가 있다면 [WWMI에서 옮겨 오기](https://overtone.tools/from-wwmi.html)를 읽어 보세요. 가이드는 영어로 되어 있어요.
 
 ## 소식과 도움말
 

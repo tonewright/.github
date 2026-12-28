@@ -7,8 +7,8 @@
 <p align="center"><a href="https://github.com/tonewright/.github/blob/main/profile/README.md">English</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.zh-CN.md">简体中文</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.ko.md">한국어</a> · <b>日本語</b> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.de.md">Deutsch</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.uk.md">Українська</a></p>
 
 <p align="center">
-  <a href="https://tonewright.dev/"><img src="https://img.shields.io/github/v/release/tonewright/overtone-releases?filter=Timbre*&display_name=release&label=%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89&labelColor=161920&color=d9c08a&style=for-the-badge" alt="ダウンロード"></a>
-  <a href="https://tonewright.dev/guides.html"><img src="https://img.shields.io/badge/%E3%82%AC%E3%82%A4%E3%83%89-161920?style=for-the-badge" alt="ガイド"></a>
+  <a href="https://overtone.tools/"><img src="https://img.shields.io/github/v/release/tonewright/overtone-releases?filter=Timbre*&display_name=release&label=%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89&labelColor=161920&color=d9c08a&style=for-the-badge" alt="ダウンロード"></a>
+  <a href="https://overtone.tools/guides.html"><img src="https://img.shields.io/badge/%E3%82%AC%E3%82%A4%E3%83%89-161920?style=for-the-badge" alt="ガイド"></a>
   <a href="https://discord.gg/QrD7CSGAbC"><img src="https://img.shields.io/badge/Discord-161920?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://github.com/orgs/tonewright/projects/1"><img src="https://img.shields.io/badge/%E3%83%AD%E3%83%BC%E3%83%89%E3%83%9E%E3%83%83%E3%83%97-161920?style=for-the-badge" alt="ロードマップ"></a>
 </p>
@@ -22,7 +22,7 @@
   </tr>
 </table>
 
-どちらも無料のベータ版で、Windows 10 と 11 に対応しています。初めての方は[はじめに](https://tonewright.dev/getting-started.html)を、すでにMODをお持ちの方は[WWMI からの移行](https://tonewright.dev/from-wwmi.html)をご覧ください。ガイドは英語です。
+どちらも無料のベータ版で、Windows 10 と 11 に対応しています。初めての方は[はじめに](https://overtone.tools/getting-started.html)を、すでにMODをお持ちの方は[WWMI からの移行](https://overtone.tools/from-wwmi.html)をご覧ください。ガイドは英語です。
 
 ## お知らせとヘルプ
 
