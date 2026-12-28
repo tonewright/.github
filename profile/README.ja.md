@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tonewright/.github/main/profile/banner.png" alt="Tonewright: Overtone, Timbre" width="100%">
+  <img src="https://raw.githubusercontent.com/tonewright/.github/main/profile/banner.png" alt="Tonewright" width="100%">
 </p>
 
 <h3 align="center">DirectX 12 版『鳴潮』のMODツールとオープンソースライブラリ</h3>
@@ -13,7 +13,7 @@
   <a href="https://github.com/orgs/tonewright/projects/1"><img src="https://img.shields.io/badge/%E3%83%AD%E3%83%BC%E3%83%89%E3%83%9E%E3%83%83%E3%83%97-161920?style=for-the-badge" alt="ロードマップ"></a>
 </p>
 
-## Overtone と Timbre
+## アプリ
 
 <table>
   <tr>

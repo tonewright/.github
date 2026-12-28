@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tonewright/.github/main/profile/banner.png" alt="Tonewright: Overtone, Timbre" width="100%">
+  <img src="https://raw.githubusercontent.com/tonewright/.github/main/profile/banner.png" alt="Tonewright" width="100%">
 </p>
 
 <h3 align="center">DirectX 12용 명조: 워더링 웨이브 모드 도구와 오픈 소스 라이브러리</h3>
@@ -13,7 +13,7 @@
   <a href="https://github.com/orgs/tonewright/projects/1"><img src="https://img.shields.io/badge/%EB%A1%9C%EB%93%9C%EB%A7%B5-161920?style=for-the-badge" alt="로드맵"></a>
 </p>
 
-## Overtone과 Timbre
+## 앱
 
 <table>
   <tr>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tonewright/.github/main/profile/banner.png" alt="Tonewright: Overtone, Timbre" width="100%">
+  <img src="https://raw.githubusercontent.com/tonewright/.github/main/profile/banner.png" alt="Tonewright" width="100%">
 </p>
 
 <h3 align="center">Інструменти для модів Wuthering Waves на DirectX 12 і бібліотеки з відкритим кодом</h3>
@@ -13,7 +13,7 @@
   <a href="https://github.com/orgs/tonewright/projects/1"><img src="https://img.shields.io/badge/%D0%9F%D0%BB%D0%B0%D0%BD%D0%B8-161920?style=for-the-badge" alt="Плани"></a>
 </p>
 
-## Overtone і Timbre
+## Програми
 
 <table>
   <tr>

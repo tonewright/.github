@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tonewright/.github/main/profile/banner.png" alt="Tonewright: Overtone, Timbre" width="100%">
+  <img src="https://raw.githubusercontent.com/tonewright/.github/main/profile/banner.png" alt="Tonewright" width="100%">
 </p>
 
 <h3 align="center">《鸣潮》DirectX 12 Mod 工具与开源库</h3>
@@ -13,7 +13,7 @@
   <a href="https://github.com/orgs/tonewright/projects/1"><img src="https://img.shields.io/badge/%E8%B7%AF%E7%BA%BF%E5%9B%BE-161920?style=for-the-badge" alt="路线图"></a>
 </p>
 
-## Overtone 与 Timbre
+## 应用
 
 <table>
   <tr>
