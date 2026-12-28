@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tonewright/.github/main/profile/banner.png" alt="Tonewright" width="100%">
+  <img src="https://raw.githubusercontent.com/tonewright/.github/main/profile/banner.png" alt="Overtone" width="100%">
 </p>
 
 <h3 align="center">《鸣潮》DirectX 12 Mod 工具与开源库</h3>
