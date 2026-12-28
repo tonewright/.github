@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/tonewright/.github/main/profile/banner.png" alt="Overtone" width="100%">
 </p>
 
-<h3 align="center">Mod tools for Wuthering Waves on DirectX 12, and open-source libraries</h3>
+<h3 align="center">Mod tools for games on DirectX 12, and open-source libraries</h3>
 
 <p align="center"><b>English</b> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.zh-CN.md">简体中文</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.ko.md">한국어</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.ja.md">日本語</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.de.md">Deutsch</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.uk.md">Українська</a></p>
 

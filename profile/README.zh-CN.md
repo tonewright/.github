@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/tonewright/.github/main/profile/banner.png" alt="Overtone" width="100%">
 </p>
 
-<h3 align="center">《鸣潮》DirectX 12 Mod 工具与开源库</h3>
+<h3 align="center">DirectX 12 游戏 Mod 工具与开源库</h3>
 
 <p align="center"><a href="https://github.com/tonewright/.github/blob/main/profile/README.md">English</a> · <b>简体中文</b> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.ko.md">한국어</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.ja.md">日本語</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.de.md">Deutsch</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.uk.md">Українська</a></p>
 

@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/tonewright/.github/main/profile/banner.png" alt="Overtone" width="100%">
 </p>
 
-<h3 align="center">DirectX 12 版『鳴潮』のMODツールとオープンソースライブラリ</h3>
+<h3 align="center">DirectX 12 ゲーム向けのMODツールとオープンソースライブラリ</h3>
 
 <p align="center"><a href="https://github.com/tonewright/.github/blob/main/profile/README.md">English</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.zh-CN.md">简体中文</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.ko.md">한국어</a> · <b>日本語</b> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.de.md">Deutsch</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.uk.md">Українська</a></p>
 

@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/tonewright/.github/main/profile/banner.png" alt="Overtone" width="100%">
 </p>
 
-<h3 align="center">DirectX 12용 명조: 워더링 웨이브 모드 도구와 오픈 소스 라이브러리</h3>
+<h3 align="center">DirectX 12 게임용 모드 도구와 오픈 소스 라이브러리</h3>
 
 <p align="center"><a href="https://github.com/tonewright/.github/blob/main/profile/README.md">English</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.zh-CN.md">简体中文</a> · <b>한국어</b> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.ja.md">日本語</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.de.md">Deutsch</a> · <a href="https://github.com/tonewright/.github/blob/main/profile/README.uk.md">Українська</a></p>
 
