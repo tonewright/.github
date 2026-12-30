@@ -1,0 +1,71 @@
+<h1 align="center">{{project}}</h1>
+
+<p align="center">{{One sentence about what the reader can do.}}</p>
+
+<p align="center">
+  <a href="https://github.com/tonewright/{{repo}}/actions/workflows/check.yml"><img src="https://github.com/tonewright/{{repo}}/actions/workflows/check.yml/badge.svg?branch=main&amp;event=push" alt="Check {{project}}"></a>
+  <a href="{{manifest}}"><img src="https://img.shields.io/badge/{{runtime}}-{{version}}-d9c08a?labelColor=161920" alt="{{runtime}} {{version}}"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-{{license_badge}}-d9c08a?labelColor=161920" alt="{{license}}"></a>
+</p>
+
+<p align="center">
+  <a href="#try-it">Try it</a> ·
+  <a href="#install">Install</a> ·
+  <a href="#{{task_anchor}}">{{task}}</a> ·
+  <a href="#choose-a-package">Packages</a> ·
+  <a href="#performance">Performance</a> ·
+  <a href="DECISIONS.md">Documentation</a>
+</p>
+
+{{Describe a concrete input, the action the reader takes and the result they should see.}}
+{{Explain what the project handles and what the caller supplies.}}
+
+<!-- Optional. Keep a demo or screenshot here if it makes the result easier to understand. -->
+## Try it
+
+{{Link to a demo or give a short command. Tell the reader what to change and what to look for.}}
+
+## Install
+
+{{Name the prerequisites and say where to run the command or put the dependency.}}
+
+```sh
+{{install_command}}
+```
+
+<!-- For "Tune a spring", use "tune-a-spring" as the task anchor in the navigation. -->
+## {{task}}
+
+{{Give the smallest useful input and the expected output.}}
+
+<details>
+<summary><strong>Try it in {{language}}</strong> · {{task}}</summary>
+
+{{Say where to save the example and how to run it.}}
+
+```{{language_id}}
+{{complete_example}}
+```
+
+</details>
+
+<!-- Optional. Use this table for crates, solvers, commands or other choices. -->
+## Choose a package
+
+| Task | Start with |
+| :--- | :--- |
+| {{first_task}} | [{{first_package}}]({{first_guide}}) |
+| {{second_task}} | [{{second_package}}]({{second_guide}}) |
+
+<!-- Optional. Give the workload and test environment for any numbers you quote. -->
+## Performance
+
+{{Explain which operation matters, how to measure it and how to interpret the result.}}
+
+```sh
+{{benchmark_command}}
+```
+
+## Project
+
+[Documentation](DECISIONS.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [{{license}}](LICENSE)
